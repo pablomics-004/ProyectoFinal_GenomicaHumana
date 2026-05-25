@@ -1,3 +1,4 @@
 # Archivos a ignorar
 data/*.gz
 data/*.vcf
+results/clinvar_omim_vep.tsv

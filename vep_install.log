@@ -1,0 +1,12 @@
+nohup: ignoring input
+ - getting list of available cache files
+ - downloading https://ftp.ensembl.org/pub/release-115/variation/indexed_vep_cache/homo_sapiens_vep_115_GRCh38.tar.gz
+ - unpacking homo_sapiens_vep_115_GRCh38.tar.gz
+ - converting cache, this may take some time but will allow VEP to look up variants and frequency data much faster
+ - use CTRL-C to cancel if you do not wish to convert this cache now (you may run convert_cache.pl later)
+2026-05-24 08:14:50 - Processing homo_sapiens
+2026-05-24 08:14:50 - Processing version 115_GRCh38
+2026-05-24 08:14:50 - No unprocessed types remaining, skipping
+2026-05-24 08:14:50 - All done!
+
+All done
